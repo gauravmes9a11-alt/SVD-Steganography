@@ -1,5 +1,12 @@
 # SVD-Based Image Steganography
 
+## Team Information
+| Name | SRN |
+|------|-----|
+| Harshitha.B.T | PES1UG24AM118 |
+| Gaurav Shivakumar | PES1UG24AM104 |
+
+
 Hide a secret image inside a cover image using **Singular Value Decomposition (SVD)** — the cover looks completely unchanged to the eye, but the secret can be mathematically extracted from its singular values.
 
 ## How It Works
